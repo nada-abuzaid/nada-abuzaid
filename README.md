@@ -1,32 +1,33 @@
-<div align="left"><h1> Hi, I'm Nada! <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50"></h1>
+# Hi, I'm Nada! <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="40" alt="" />
 
-<p>🎓 Cyber Information Security Engineering at UCAS</p>
+**Cybersecurity engineer with a full-stack development background**, specializing in web security and interested in penetration testing.
 
-<p>👩‍💻 Member at Sadeem Club</p>
+- B.Sc. in Information Cyber Security Engineering, **UCAS**, Gaza
+- Cybersecurity Intern at **BRR Technology Solutions**.
+- Top 8% on **TryHackMe**
+- Previously: Front-end Developer at **Simplify**, Full-stack Developer Intern at **Syrona Health** (via Google for Startups)
 
-<p>💻 Full-stack Developer at Google For Startups </p>
+## Languages & Tools
 
-<p>🐧 Using Linux OS</p>
+**Security & Systems**
 
-## 🔧 Languages & Tools
+<img src="https://skillicons.dev/icons?i=kali,linux" alt="Kali, Linux" />
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=mongodb,nodejs,js,py,html,postman,git,bootstrap,gatsby,redux,css,docker,cpp,react,ps,kali,postgres,figma,java,linux,express,github,notion,codepen" />
+**Languages**
 
-## <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="40"> Activity
+<img src="https://skillicons.dev/icons?i=py,js,java,cpp,html,css" alt="Python, JavaScript, Java, C++, HTML, CSS" />
 
-<div align="center">
-  <img height="185em" src="https://github-readme-stats.vercel.app/api?username=nada-abuzaid&theme=dark&show_icons=true&count_private=false" />
-</div>
+**Web & Databases**
 
-<br>
+<img src="https://skillicons.dev/icons?i=react,redux,gatsby,bootstrap,nodejs,express,postgres,mongodb" alt="React, Redux, Gatsby, Bootstrap, Node.js, Express, PostgreSQL, MongoDB" />
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma,notion" alt="Git, GitHub, Docker, Postman, Figma" />
 
 ## Contact
 
-<a href="mailto:nada.b.abu.zaid@gmail.com?subject=Email From GitHub Account">
-<img src="https://img.shields.io/badge/Gmail-nada.b.abu.zaid%40gmail.com-blue" /></a>
-
-[![Twitter: abuzaid_nada](https://img.shields.io/twitter/follow/abuzaid_nada?style=social&theme=highcontrast)](https://twitter.com/abuzaid_nada)
-
-</div>
-
+[![Email](https://img.shields.io/badge/Email-nada.b.abu.zaid%40gmail.com-2563eb?style=for-the-badge)](mailto:nada.b.abu.zaid@gmail.com)
+[![X](https://img.shields.io/badge/X-@abuzaid__nada-1f2937?style=for-the-badge&logo=x)](https://twitter.com/abuzaid_nada)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-2563eb?style=for-the-badge)](https://www.linkedin.com/in/nadaabuzaid/)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-1f2937?style=for-the-badge&logo=tryhackme)](https://tryhackme.com/p/nada.abuzaid)
